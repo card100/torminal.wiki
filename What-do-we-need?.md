@@ -1,0 +1,1 @@
+If you want to help out with torminal but don't know where to start we recommend that you check out the [Issues](https://github.com/card100/torminal/issues)and [Projects](https://github.com/card100/torminal/projects).  They have commands and features being requested.

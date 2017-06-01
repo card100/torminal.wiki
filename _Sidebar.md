@@ -6,13 +6,13 @@
 * The Contributor's Checklist
 
 ## Commands
-`Shell`
+**`Shell`**
 
-`git`
+**`git`**
 
-`Batch`
+**`Batch`**
 
-`Custom`
+**`Custom`**
 
 
 

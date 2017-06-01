@@ -1,5 +1,5 @@
 [**Home**](https://github.com/card100/torminal/wiki)
-## Contribute
+## [Contribute](https://github.com/card100/torminal/wiki/Contribute)
 * What do we need?
 * How is it built?
 * Add to credits

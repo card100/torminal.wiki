@@ -1,6 +1,6 @@
 [**Home**](https://github.com/card100/torminal/wiki)
 ## [Contribute](https://github.com/card100/torminal/wiki/Contribute)
-* What do we need?
+* [What do we need?](https://github.com/card100/torminal/wiki/What-do-we-need%3F)
 * How is it built?
 * Add to credits
 * The Contributor's Checklist

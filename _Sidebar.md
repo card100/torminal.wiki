@@ -1,4 +1,4 @@
-**Home**
+[**Home**](https://github.com/card100/torminal/wiki)
 ## Contribute
 * What do we need?
 * How is it built?

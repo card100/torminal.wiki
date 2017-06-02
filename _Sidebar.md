@@ -8,13 +8,13 @@
 ## Commands
 **`Shell`**
 - <a href="https://github.com/card100/torminal/wiki/Help">`help`</a>
-- <a href="https://github.com/card100/torminal/wiki/Date">`date`</a>
+- <a href="https://github.com/card100/torminal/wiki/Clock">`clock`</a>
 
 **`git`**
 
 **`Batch`**
 
 **`Custom`**
-- <a href="https://github.com/card100/torminal/wiki/Clock">`clock`</a>
+- <a href="https://github.com/card100/torminal/wiki/Date">`date`</a>
 
 

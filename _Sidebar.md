@@ -12,6 +12,7 @@
 - <a href="https://github.com/card100/torminal/wiki/Clock">`clock`</a>
 
 **`git`**
+- <a href="https://github.com/card100/torminal/wiki/GitCommand">`git`</a>
 
 **`Batch`**
 

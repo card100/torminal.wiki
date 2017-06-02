@@ -7,7 +7,7 @@
 
 ## Commands
 **`Shell`**
-<a href="https://github.com/card100/torminal/wiki/Date">- `date`</a>
+- <a href="https://github.com/card100/torminal/wiki/Date">`date`</a>
 
 **`git`**
 

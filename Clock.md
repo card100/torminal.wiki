@@ -1,10 +1,10 @@
-Command: clock
+**Command:** clock
 
-Category: custom
+**Category:** custom
 
-Args: None
+**Args:** None
 
-Function: Displays date and time
+**Function:** Displays date and time
 
-Timeline:
+**Timeline:**
 1. v0.1 Alpha

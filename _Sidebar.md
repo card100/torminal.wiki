@@ -7,12 +7,12 @@
 
 ## Commands
 **`Shell`**
-
+- `date`
 **`git`**
 
 **`Batch`**
 
 **`Custom`**
-
+- `clock`
 
 

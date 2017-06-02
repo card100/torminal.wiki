@@ -1,6 +1,6 @@
-**Command:** clock
+**Command:** `clock`
 
-**Category:** custom
+**Category:** shell
 
 **Args:** None
 

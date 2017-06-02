@@ -1,10 +1,10 @@
-Command: _date_
+**Command:** date
 
-Category: _custom_
+**Category:** custom
 
-Args: _None_
+**Args:** None
 
-Function: _Displays date and time_
+**Function:** Displays date and time
 
 **Timeline:**
 1. v0.1 Alpha

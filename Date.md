@@ -1,4 +1,4 @@
-**Command:** date
+**Command:** `date`
 
 **Category:** custom
 

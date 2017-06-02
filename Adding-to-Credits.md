@@ -1,0 +1,1 @@
+For the time being, when a pull request is accepted the user's Username and Name will be added to the terminal when "credits" is typed.

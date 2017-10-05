@@ -1,1 +1,1 @@
-Nano Is A Command In Progreess
+Nano Is A Command In Progress

@@ -7,9 +7,10 @@
 
 ## Commands
 **`Shell`**
+- <a href="https://github.com/card100/torminal/wiki/Clock">`clock`</a>
+- <a href="https://github.com/card100/torminal/wiki/Date">`date`</a>
 - <a href="https://github.com/card100/torminal/wiki/Help">`help`</a>
 - <a href="https://github.com/card100/torminal/wiki/Ls">`ls`</a>
-- <a href="https://github.com/card100/torminal/wiki/Clock">`clock`</a>
 - <a href="https://github.com/card100/torminal/wiki/nano">`nano`</a>
 
 **`git`**
